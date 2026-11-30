@@ -14,7 +14,7 @@
 2026-11-30,Ferlin L.,2,09:15:00,4TWENa,,,V222>D320,WIS,Lokaalwijziging,Ferlin Leen,leen.ferlin@sgsintpaulus.eu,,VTI_4TWENa_Leerlingen@sgsintpaulus.eu,,,293907792688
 2026-11-30,Depraetere K.,2,09:15:00,5OAa,,,V220,LO,Turpijn B.,Depraetere Klaus,Klaus.Depraetere@sgsintpaulus.eu,,VTI_5OAa_Leerlingen@sgsintpaulus.eu,,,338902485448
 2026-11-30,De Langhe Y.,2,09:15:00,6OAb,,,PL V004,TAAK,Callu F.,De Langhe Yves,Yves.DeLanghe@sgsintpaulus.eu,,,,TAAK op TEAMS,458940691758
-2026-11-30,,3,10:20:00,2SBHb x & 2SBHa x,,,B165,SWCO,Degroote W.,,,,,,,179909180208
+2026-11-30,Nolf M.,3,10:20:00,2SBHb x & 2SBHa x,,,B165,SWCO,Degroote W.,Nolf Mathieu,mathieu.nolf@sgsintpaulus.eu,,,,,372000694028
 2026-11-30,Ferlin L.,3,10:20:00,1STa,,,V222>B155,WIS,Lokaalwijziging,Ferlin Leen,leen.ferlin@sgsintpaulus.eu,,VTI_1STa_Leerlingen@sgsintpaulus.eu,,,293907791638
 2026-11-30,Vercauteren G.,3,10:20:00,2SMEc,,,V241,STCAD,Lagrou G.,Vercauteren Guy,Guy.Vercauteren@sgsintpaulus.eu,,VTI_2SMEc_Leerlingen@sgsintpaulus.eu,,,356902885538
 2026-11-30,Notebaert L.,3,10:20:00,3ET,,,A161,WIS,Behouden opdracht,Notebaert Lotte,lotte.notebaert@sgsintpaulus.eu,,VTI_3ET_Leerlingen@sgsintpaulus.eu,,,203889380778
@@ -28,6 +28,8 @@
 2026-11-30,De Langhe Y.,4,11:10:00,4EMT,,,V243,WIS,Behouden opdracht,De Langhe Yves,Yves.DeLanghe@sgsintpaulus.eu,,,,,180857778698
 2026-11-30,Ackerman L.,4,11:10:00,5DN & 5EI,,,PL V004,STUDIE,Turpijn B.,Ackerman Lucie,Lucie.Ackerman@sgsintpaulus.eu,,VTI_5DN_Leerlingen@sgsintpaulus.eu; VTI_5EI_Leerlingen@sgsintpaulus.eu,,,453921000408
 2026-11-30,Imbo S.,4,11:10:00,6ADT & 6ET,,,V122>A038,AAR,Lokaalwijziging,Imbo Sofie,Sofie.Imbo@sgsintpaulus.eu,,VTI_6ADT_Leerlingen@sgsintpaulus.eu; VTI_6ET_Leerlingen@sgsintpaulus.eu,,,272837882168
+2026-11-30,Notebaert L.,5,13:10:00,,,,V004,PLA,Verhulst W.,Notebaert Lotte,lotte.notebaert@sgsintpaulus.eu,,,,,401952180390
+2026-11-30,Verhulst W.,5 ~ 6,13:10:00,1Ba,,,B165,TCN$H,Degroote W.,Verhulst Wouter,wouter.verhulst@sgsintpaulus.eu,,VTI_1Ba_Leerlingen@sgsintpaulus.eu,,,377971979818
 2026-11-30,Goedefroo N.,5,13:10:00,2BEMb,,,B155>A038,FRA,Lokaalwijziging,Goedefroo Nancy,Nancy.Goedefroo@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,264919583238
 2026-11-30,Ossieur W.,5 ~ 6,13:10:00,3Mc,,,D030,MEC$KW,Adelaere S.,Ossieur Willem,willem.ossieur@sgsintpaulus.eu,,,,,363901190118
 2026-11-30,De Keukeleire M.,5,13:10:00,3TWEE,,,PL V004,STUDIE,Verstraete G.,De Keukeleire Mike,mike.dekeukeleire@sgsintpaulus.eu,,VTI_3TWEE_Leerlingen@sgsintpaulus.eu,,,294929782698
@@ -137,58 +139,3 @@
 2026-12-04,Declercq D.,4,11:10:00,5AT,,,A115>V250,GOD,Lokaalwijziging,Declercq Dirk,Dirk.Declercq@sgsintpaulus.eu,,VTI_5AT_Leerlingen@sgsintpaulus.eu,,,163900278358
 2026-12-04,Notebaert L.,5,13:10:00,2BEMb,,,B152>A038,WIS,Lokaalwijziging,Notebaert Lotte,lotte.notebaert@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,203889377138
 2026-12-04,De Volder B.,5,13:10:00,2SMEc,,,C131,ST$STEMt,Lagrou G.,De Volder Bram,Bram.Devolder@sgsintpaulus.eu,,VTI_2SMEc_Leerlingen@sgsintpaulus.eu,,,383891785008
-2026-12-04,De Volder B.,6,14:00:00,2BEMb,,,C131,STEM$STAE,Lagrou G.,De Volder Bram,Bram.Devolder@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,383891784108
-2026-12-04,Roobroeck B.,7,15:05:00,2BEMb,,,PL V004,STUDIE,Lagrou G.,Roobroeck Bart,Bart.Roobroeck@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,358900377718
-2026-12-03,Geannuleerde opdracht,1 ~ 2,08:25:00,1SWa w & 1SWa x & 1SWa y & 1SWa z & 1SWb w & 1SWb x & 1SWb y & 1SWb z & 1SWc w & 1SWc x & 1SWc y & 1SWc z,,,NTB,TAAK,Boucquez J. & De Keukeleire M. & Degroote W. & Lagrou G. & Vercauteren G.,,,,,,Geannuleerde opdracht,172908181178
-2026-11-30,Geannuleerde opdracht,,08:25:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202619508
-2026-12-01,Geannuleerde opdracht,1 ~ 2,08:25:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202620218
-2026-12-03,Geannuleerde opdracht,1 ~ 2,08:25:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202620238
-2026-12-02,Geannuleerde opdracht,1 ~ 2,08:25:00,5HTa x & 5HTb x,,,NTB,TAAK,Nollet C.,,,,,,Geannuleerde opdracht,163898383658
-2026-12-03,Geannuleerde opdracht,1 ~ 2,08:25:00,5HTa x & 5HTb x,,,NTB,TAAK,Nollet C.,,,,,,Geannuleerde opdracht,163898383648
-2026-12-01,Geannuleerde opdracht,1 ~ 2,08:25:00,2BEMb,,,NTB,TAAK,Duymelinck L.,,,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298848684918
-2026-12-02,Geannuleerde opdracht,1 ~ 2,08:25:00,2BEMc,,,NTB,TAAK,Duymelinck L.,,,,VTI_2BEMc_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298848684909
-2026-12-03,Geannuleerde opdracht,1 ~ 2,08:25:00,5ADT,,,NTB,TAAK,Breye P.,,,,VTI_5ADT_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,166828685978
-2026-12-02,Geannuleerde opdracht,1 ~ 2,08:25:00,5DN & 5EI,,,NTB,TAAK,Breye P.,,,,VTI_5DN_Leerlingen@sgsintpaulus.eu; VTI_5EI_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,166828685988
-2026-12-04,Geannuleerde opdracht,1,08:25:00,5HTb,,,NTB,TAAK,D'Haene H.,,,,VTI_5HTb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,-202620248
-2026-12-04,Geannuleerde opdracht,1,08:25:00,5LC & 5SV,,,NTB,TAAK,Turpijn B.,,,,VTI_5LC_Leerlingen@sgsintpaulus.eu; VTI_5SV_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,164849883948
-2026-12-01,Geannuleerde opdracht,1 ~ 2,08:25:00,6MEE & 6MEM,,,NTB,TAAK,Soete V.,,,,VTI_6MEE_Leerlingen@sgsintpaulus.eu; VTI_6MEM_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,171808785218
-2026-12-01,Geannuleerde opdracht,2,09:15:00,Planton,,,NTB,TAAK,Breye P.,,,,,,Geannuleerde opdracht,166828685090
-2026-12-04,Geannuleerde opdracht,2,09:15:00,2SWb,,,NTB,TAAK,Duymelinck L.,,,,VTI_2SWb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298848683989
-2026-12-01,Geannuleerde opdracht,3,10:20:00,Planton,,,NTB,TAAK,Turpijn B.,,,,,,Geannuleerde opdracht,164849882020
-2026-12-02,Geannuleerde opdracht,3 ~ 4,10:20:00,2SMEa w & 2SMEa x & 2SMEa y & 2SMEa z & 2SMEb w & 2SMEb x & 2SMEb y & 2SMEb z & 2SMEc w & 2SMEc x & 2SMEc y & 2SMEc z,,,NTB,TAAK,Baert M. & Deweer-Taelman K. & Lagrou G. & Noterman J. & Vercauteren G.,,,,,,Geannuleerde opdracht,289829792678
-2026-12-01,Geannuleerde opdracht,3 ~ 4,10:20:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202622168
-2026-12-02,Geannuleerde opdracht,3,10:20:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202622178
-2026-12-03,Geannuleerde opdracht,3 ~ 4,10:20:00,1Bb,,,NTB,TAAK,Lagrou G.,,,,VTI_1Bb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,191810081199
-2026-12-02,Geannuleerde opdracht,3 ~ 4,10:20:00,2BHMa,,,NTB,TAAK,Duymelinck L.,,,,VTI_2BHMa_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298848682958
-2026-12-04,Geannuleerde opdracht,3,10:20:00,5LC & 5SV,,,NTB,TAAK,Turpijn B.,,,,VTI_5LC_Leerlingen@sgsintpaulus.eu; VTI_5SV_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,164849881998
-2026-11-30,Geannuleerde opdracht,3,10:20:00,6AT & 6MT,,,NTB,TAAK,Callu F.,,,,VTI_6AT_Leerlingen@sgsintpaulus.eu; VTI_6MT_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,277880289668
-2026-12-04,Geannuleerde opdracht,3 ~ 4,10:20:00,6DN & 6EI,,,NTB,TAAK,Breye P.,,,,VTI_6DN_Leerlingen@sgsintpaulus.eu; VTI_6EI_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,166828684018
-2026-11-30,Geannuleerde opdracht,4,11:10:00,Planton,,,NTB,TAAK,Callu F.,,,,,,Geannuleerde opdracht,277880288760
-2026-12-02,Geannuleerde opdracht,4,11:10:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202623078
-2026-12-01,Geannuleerde opdracht,4 ~ 5,11:10:00,2BEMa,,,NTB,TAAK,Duymelinck L.,,,,VTI_2BEMa_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298848682068
-2026-12-04,Geannuleerde opdracht,4,11:10:00,5OAb,,,NTB,TAAK,Turpijn B.,,,,VTI_5OAb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,164849881098
-2026-12-03,Geannuleerde opdracht,5 ~ 6,13:10:00,1STc TG1 & 1STc TG2 & 1STc TG3 & 1STc TG4 & 1STc TG5 & 1STc TG6 & 1STa TG1 & 1STa TG2 & 1STa TG3 & 1STa TG4 & 1STa TG5 & 1STa TG6 & 1STb TG1 & 1STb TG2 & 1STb TG3 & 1STb TG4 & 1STb TG5 & 1STb TG6,,,NTB,TAAK,Baert M. & Cornelis F. & De Keukeleire M. & Degroote W. & Deweer-Taelman K. & Lagrou G. & Van Welden F.,,,,,,Geannuleerde opdracht,289829789768
-2026-12-04,Geannuleerde opdracht,5,13:10:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202625098
-2026-12-01,Geannuleerde opdracht,,13:10:00,5HTa x & 5HTb x,,,NTB,TAAK,Nollet C.,,,,,,Geannuleerde opdracht,163898378818
-2026-11-30,Geannuleerde opdracht,,13:10:00,5HTa x & 5HTb x,,,NTB,TAAK,Nollet C.,,,,,,Geannuleerde opdracht,163898379528
-2026-11-30,Geannuleerde opdracht,5 ~ 6,13:10:00,1Ba,,,NTB,TAAK,Degroote W.,,,,VTI_1Ba_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,179909177308
-2026-11-30,Geannuleerde opdracht,5,13:10:00,4Hb,,,NTB,TAAK,De Clerck L. & Tack S.,,,,VTI_4Hb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298888785208
-2026-11-30,Geannuleerde opdracht,5,13:10:00,5BHW,,,NTB,TAAK,Callu F.,,,,VTI_5BHW_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,277880286768
-2026-12-04,Geannuleerde opdracht,5 ~ 6,13:10:00,7BIa,,,NTB,TAAK,Vanassche B.,,,,VTI_7BIa_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,187850383678
-2026-12-04,Geannuleerde opdracht,,14:00:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202625998
-2026-12-03,Geannuleerde opdracht,6,14:00:00,5HTa Gx & 5HTb Gx,,,NTB,TAAK,Nollet C.,,,,,,Geannuleerde opdracht,163898377898
-2026-12-01,Geannuleerde opdracht,6 ~ 7,14:00:00,2BHMb,,,NTB,TAAK,Duymelinck L.,,,,VTI_2BHMb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298848679168
-2026-11-30,Geannuleerde opdracht,6,14:00:00,3Mb,,,NTB,TAAK,De Clerck L.,,,,VTI_3Mb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298888784308
-2026-11-30,Geannuleerde opdracht,6,14:00:00,6ADT & 6ET,,,NTB,TAAK,Callu F.,,,,VTI_6ADT_Leerlingen@sgsintpaulus.eu; VTI_6ET_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,277880285868
-2026-11-30,Geannuleerde opdracht,7,15:05:00,3Mb,,,NTB,TAAK,De Clerck L.,,,,VTI_3Mb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298888783258
-2026-11-30,Geannuleerde opdracht,7,15:05:00,6OAa,,,NTB,TAAK,Callu F.,,,,,,Geannuleerde opdracht,277880284818
-2026-12-04,Geannuleerde opdracht,7 ~ 8,15:05:00,7BIb,,,NTB,TAAK,Vanassche B.,,,,VTI_7BIb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,187850381728
-2026-12-01,Geannuleerde opdracht,8,15:55:00,0,,,NTB,TAAK,Lagrou G.,,,,,,Geannuleerde opdracht,191810075860
-2026-11-30,Geannuleerde opdracht,8,15:55:00,6DN & 6EI & 6LC,,,NTB,TAAK,Callu F.,,,,VTI_6DN_Leerlingen@sgsintpaulus.eu; VTI_6EI_Leerlingen@sgsintpaulus.eu; VTI_6LC_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,277880284318
-2026-12-02,Geannuleerde opdracht,,16:45:00,0,,,NTB,TAAK,Nollet C.,,,,,,Geannuleerde opdracht,163898375450
-2026-12-03,Geannuleerde opdracht,,16:45:00,0,,,NTB,TAAK,Breye P.,,,,,,Geannuleerde opdracht,166828677770
-2026-12-03,Geannuleerde opdracht,,16:45:00,0,,,NTB,TAAK,Demeulemeester C.,,,,,,Geannuleerde opdracht,167919778210
-2026-12-04,Geannuleerde opdracht,,16:45:00,0,,,NTB,TAAK,Vanassche B.,,,,,,Geannuleerde opdracht,187850380320
-2026-12-01,Geannuleerde opdracht,,16:45:00,0,,,NTB,TAAK,Braeckevelt W.,,,,,,Geannuleerde opdracht,182868876670
-2026-12-04,Geannuleerde opdracht,,16:45:00,0,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202628441
-2026-11-30,Geannuleerde opdracht,,16:45:00,0,,,NTB,TAAK,Verstraete G.,,,,,,Geannuleerde opdracht,192848174720
