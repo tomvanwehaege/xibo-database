@@ -51,7 +51,7 @@
 2026-11-30,Van Herreweghe B.,8,15:55:00,4Hb,,,PL V004,STUDIE,Verstraete G.,Van Herreweghe Britt,britt.vanherreweghe@sgsintpaulus.eu,,VTI_4Hb_Leerlingen@sgsintpaulus.eu,,,394878279148
 2026-11-30,Deconinck L.,8,15:55:00,4TWENa,,,V007>V111,NED,Lokaalwijziging,Deconinck Lode,Lode.Deconinck@sgsintpaulus.eu,,VTI_4TWENa_Leerlingen@sgsintpaulus.eu,,,169867682328
 2026-11-30,Naessens J.,8,15:55:00,6ADT & 6ET,,,V246>V007,NED,Lokaalwijziging,Naessens Jan,Jan.Naessens@sgsintpaulus.eu,,VTI_6ADT_Leerlingen@sgsintpaulus.eu; VTI_6ET_Leerlingen@sgsintpaulus.eu,,,176868079368
-2026-12-01,Baert M. & Deweer-Taelman K. & Noterman J. & Vercauteren G.,1,08:25:00,2SMEa w & 2SMEa x & 2SMEa y & 2SMEa z & 2SMEb w & 2SMEb x & 2SMEb y & 2SMEb z & 2SMEc w & 2SMEc x & 2SMEc y & 2SMEc z,,,C131 Techn Elek STEM & C132 Techn Elek STEM & D010 Technologie MECH 2de jaar & D020 Technologie MECH 2de jaar,ST$STEMp,Baert M. & Deweer-Taelman K. & Lagrou G. & Noterman J. & Vercauteren G.,,,,,,,579862209468
+2026-12-01,Baert M. & Deweer-Taelman K. & Noterman J. & Vercauteren G.,1,08:25:00,2SMEa w & 2SMEa x & 2SMEa y & 2SMEa z & 2SMEb w & 2SMEb x & 2SMEb y & 2SMEb z & 2SMEc w & 2SMEc x & 2SMEc y & 2SMEc z,,,&WAARC131C132D010D020,ST$STEMp,Baert M. & Deweer-Taelman K. & Lagrou G. & Noterman J. & Vercauteren G.,,,,,,,579862209468
 2026-12-01,Nocon V.,1,08:25:00,2BEHb,,,PL V004,STUDIE,Loosveld M.,Nocon Vicky,Vicky.Nocon@sgsintpaulus.eu,,VTI_2BEHb_Leerlingen@sgsintpaulus.eu,,,385850991848
 2026-12-01,Nocon V.,1 ~ 2,08:25:00,2BEMb,,,PL V004,TAAK,Duymelinck L.,Nocon Vicky,Vicky.Nocon@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,TAAK,584861790578
 2026-12-01,Nocon V.,1,08:25:00,2BHMa,,,PL V004,STUDIE,Degroote W.,Nocon Vicky,Vicky.Nocon@sgsintpaulus.eu,,VTI_2BHMa_Leerlingen@sgsintpaulus.eu,,,465922287108
@@ -155,6 +155,7 @@
 2026-12-03,Dehaerne J.,1 ~ 2,08:25:00,4Eb,,,PL V004,STUDIE,Noterman J.,Dehaerne Jeroen,Jeroen.Dehaerne@sgsintpaulus.eu,,VTI_4Eb_Leerlingen@sgsintpaulus.eu,,,368970583028
 2026-12-03,Vermeulen S.,1 ~ 2,08:25:00,5EI,,,D130 & D141 Huis Elektriciteit,TAAK,Braeckevelt W.,Vermeulen Stijn,stijn.vermeulen@sgsintpaulus.eu,,VTI_5EI_Leerlingen@sgsintpaulus.eu,,ONDERHOUD AFD E,367890690108
 2026-12-03,Ben Miled H.,2,09:15:00,3TWENa,,,PL V004,TWE$MFT,Demeulemeester C.,Ben Miled Hamdi,hamdi.benmiled@sgsintpaulus.eu,,VTI_3TWENa_Leerlingen@sgsintpaulus.eu,,,350032793148
+2026-12-03,Ben Miled H.,2,09:15:00,5BIa,,,PL V004,TAAK,Parmentier A.,Ben Miled Hamdi,hamdi.benmiled@sgsintpaulus.eu,,VTI_5BIa_Leerlingen@sgsintpaulus.eu,,TAAK zie SCHOOLWARE,476981995828
 2026-12-03,Van Herreweghe B.,3 ~ 4,10:20:00,1Bb,,,C131,TCN$E,Lagrou G.,Van Herreweghe Britt,britt.vanherreweghe@sgsintpaulus.eu,,VTI_1Bb_Leerlingen@sgsintpaulus.eu,,,393840184719
 2026-12-03,,3,10:20:00,2BHMa,,,B165,STEMBHM,Degroote W.,,,,VTI_2BHMa_Leerlingen@sgsintpaulus.eu,,,179909179478
 2026-12-03,Verstuyft G.,3,10:20:00,3BW,,,E030,BW$STUPW,Behouden opdracht,Verstuyft Griet,Griet.Verstuyft@sgsintpaulus.eu,,VTI_3BW_Leerlingen@sgsintpaulus.eu,,,270839502478
@@ -162,6 +163,7 @@
 2026-12-03,Nellen W.,3,10:20:00,3TWEM,,,LO1,LO,Demeulemeester C.,Nellen Winfried,Winfried.Nellen@sgsintpaulus.eu,,VTI_3TWEM_Leerlingen@sgsintpaulus.eu,,,341972888298
 2026-12-03,Van Mello G.,3 ~ 4,10:20:00,4Ea,,,C122,MEC$CADT,Behouden opdracht,Van Mello Guy,Guy.VanMello@sgsintpaulus.eu,,VTI_4Ea_Leerlingen@sgsintpaulus.eu,,,163877683318
 2026-12-03,Beyaert S.,3,10:20:00,5BIa,,,A135,HBW$CGMA,Nollet C.,Beyaert Stijn,stijn.beyaert@sgsintpaulus.eu,,VTI_5BIa_Leerlingen@sgsintpaulus.eu,,,349000088688
+2026-12-03,Depraetere K.,3,10:20:00,5BIb,,,V114,LO,Parmentier A.,Depraetere Klaus,Klaus.Depraetere@sgsintpaulus.eu,,VTI_5BIb_Leerlingen@sgsintpaulus.eu,,,468921588808
 2026-12-03,Vermeulen B.,3 ~ 4,10:20:00,5DN & 6DN & 6EI,,,D110,DN$DNT,Breye P.,Vermeulen Bart,Bart.Vermeulen@sgsintpaulus.eu,,VTI_5DN_Leerlingen@sgsintpaulus.eu; VTI_6DN_Leerlingen@sgsintpaulus.eu; VTI_6EI_Leerlingen@sgsintpaulus.eu,,,334879991678
 2026-12-03,Vermeulen S.,3 ~ 4,10:20:00,5EI,,,D130 & D141 Huis Elektriciteit,EI$EIS,Braeckevelt W.,Vermeulen Stijn,stijn.vermeulen@sgsintpaulus.eu,,VTI_5EI_Leerlingen@sgsintpaulus.eu,,,367890688158
 2026-12-03,D'hulst H.,3,10:20:00,6MT,,,B003,TM$MMC,Vandenbroucke S.,,,,VTI_6MT_Leerlingen@sgsintpaulus.eu,,,180918181558
@@ -173,10 +175,12 @@
 2026-12-03,Dupret T.,5,13:10:00,2BEMb,,,B155>A038,GOD,Lokaalwijziging,Dupret Tiffany,tiffany.dupret@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,297889894628
 2026-12-03,Vermeulen S.,5 ~ 6,13:10:00,3Eb,,,Prak,ELE$EREAp,Breye P.,Vermeulen Stijn,stijn.vermeulen@sgsintpaulus.eu,,,,,351850486378
 2026-12-03,Ossieur W.,5 ~ 6,13:10:00,3ET,,,V120,TWE$MFT,Demeulemeester C.,Ossieur Willem,willem.ossieur@sgsintpaulus.eu,,VTI_3ET_Leerlingen@sgsintpaulus.eu,,,355982589338
+2026-12-03,Velle M.,5,13:10:00,5DN & 5EI,,,PL V004,TAAK,Parmentier A.,Velle Mathis,mathis.velle@sgsintpaulus.eu,,VTI_5DN_Leerlingen@sgsintpaulus.eu; VTI_5EI_Leerlingen@sgsintpaulus.eu,,TAAK zie SCHOOLWARE,397940686048
 2026-12-03,Dupret T.,6,14:00:00,2BEMb,,,B155>A038,MAVO,Lokaalwijziging,Dupret Tiffany,tiffany.dupret@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,297889893728
 2026-12-03,Snauwaert M.,6,14:00:00,3TWENb,,,V247,WIS,Behouden opdracht,Snauwaert Matea,matea.snauwaert@sgsintpaulus.eu,,VTI_3TWENb_Leerlingen@sgsintpaulus.eu,,,103879975488
 2026-12-03,Velle M.,7,15:05:00,5HTa Gy & 5HTb Gy,,,A135,OND$LBO,Nollet C.,Velle Mathis,mathis.velle@sgsintpaulus.eu,,,,,266970078648
 2026-12-03,Sengier L.,7,15:05:00,2BEMb,,,B155>A038,NED,Lokaalwijziging,Sengier Lesley,Lesley.Sengier@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,276909375688
+2026-12-03,Nolf M.,7,15:05:00,3HTa,,,PL V004,TAAK,Parmentier A.,Nolf Mathieu,mathieu.nolf@sgsintpaulus.eu,,VTI_3HTa_Leerlingen@sgsintpaulus.eu,,TAAK zie SCHOOLWARE,486960496118
 2026-12-03,Nolf M.,7,15:05:00,3TWENb,,,PL V004,TWE$MFT,Demeulemeester C.,Nolf Mathieu,mathieu.nolf@sgsintpaulus.eu,,VTI_3TWENb_Leerlingen@sgsintpaulus.eu,,,360011293438
 2026-12-04,Demets R.,1,08:25:00,2BEHa,,,PL V004,STUDIE,Loosveld M.,Demets Rani,rani.demets@sgsintpaulus.eu,,VTI_2BEHa_Leerlingen@sgsintpaulus.eu,,,396909704188
 2026-12-04,Notebaert L.,1,08:25:00,2BEMb,,,B152>A038,WIS,Lokaalwijziging,Notebaert Lotte,lotte.notebaert@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,203889381988
@@ -257,11 +261,11 @@
 2026-12-03,Geannuleerde opdracht,5,13:10:00,4HTb,,,NTB,TAAK,De Clerck L.,,,,VTI_4HTb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298888784478
 2026-12-03,Geannuleerde opdracht,5,13:10:00,4HTb,,,NTB,TAAK,Arco K.,,,,VTI_4HTb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,171808484298
 2026-11-30,Geannuleerde opdracht,5,13:10:00,5BHW,,,NTB,TAAK,Callu F.,,,,VTI_5BHW_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,277880286768
-2026-12-04,Geannuleerde opdracht,5 ~ 6,13:10:00,5OAa,,,NTB,TAAK,Bogaerts T.,,,,VTI_5OAa_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,174839083568
-2026-12-01,Geannuleerde opdracht,5 ~ 6,13:10:00,5OAb,,,NTB,TAAK,Bogaerts T.,,,,VTI_5OAb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,174839083598
-2026-12-04,Geannuleerde opdracht,5 ~ 6,13:10:00,7BIa,,,NTB,TAAK,Vanassche B.,,,,VTI_7BIa_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,187850383678
-2026-12-04,Geannuleerde opdracht,,14:00:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202625998
-2026-12-03,regeling volgt,6,14:00:00,5HTa Gx & 5HTb Gx,,,NTB,TAAK,Nollet C.,,,,,,Geannuleerde opdracht,163898377898
+2026-12-04,regeling volgt,5 ~ 6,13:10:00,5OAa,,,NTB,TAAK,Bogaerts T.,,,,VTI_5OAa_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,174839083568
+2026-12-01,Regeling volgt,5 ~ 6,13:10:00,5OAb,,,NTB,TAAK,Bogaerts T.,,,,VTI_5OAb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,174839083598
+2026-12-04,Regeling volgt,5 ~ 6,13:10:00,7BIa,,,NTB,TAAK,Vanassche B.,,,,VTI_7BIa_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,187850383678
+2026-12-04,Regeling volgt,,14:00:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202625998
+2026-12-03,Regeling volgt,6,14:00:00,5HTa Gx & 5HTb Gx,,,NTB,TAAK,Nollet C.,,,,,,Geannuleerde opdracht,163898377898
 2026-12-01,Regeling volgt,6,14:00:00,2SMEb,,,NTB,TAAK,Deweer-Taelman K. & Noterman J.,,,,VTI_2SMEb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,182857479588
 2026-12-01,Regeling volgt,6,14:00:00,3Ea,,,NTB,TAAK,De Clerck L.,,,,,,Geannuleerde opdracht,298888783598
 2026-11-30,Regeling volgt,6,14:00:00,3Mb,,,NTB,TAAK,De Clerck L.,,,,VTI_3Mb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298888784308
