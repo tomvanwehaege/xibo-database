@@ -16,6 +16,7 @@
 2026-12-07,Callu F.,4,11:10:00,7DPMV,,,PL A013,STUDIE,Genitello S.,Callu Fran,fran.callu@sgsintpaulus.eu,,VTI_7DPMV_Leerlingen@sgsintpaulus.eu,,,463000691708
 2026-12-07,De Keukeleire M.,5,13:10:00,1SWc,,,PL A103,STUDIE,Duymelinck L.,De Keukeleire Mike,mike.dekeukeleire@sgsintpaulus.eu,,VTI_1SWc_Leerlingen@sgsintpaulus.eu,,,400930284628
 2026-12-07,Goedefroo N.,5,13:10:00,2BEMb,,,B155>A038,FRA,Lokaalwijziging,Goedefroo Nancy,Nancy.Goedefroo@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,264919582468
+2026-12-07,De Keukeleire M.,5,13:10:00,2SMEb,,,PL A103,TAAK,Vandevoorde H.,De Keukeleire Mike,mike.dekeukeleire@sgsintpaulus.eu,,VTI_2SMEb_Leerlingen@sgsintpaulus.eu,,STUDIE,398961199778
 2026-12-07,Dujardin M.,5 ~ 6,13:10:00,3Ma,,,V241,MEC$CADT,Seynaeve J.,Dujardin Mathieu,mathieu.dujardin@sgsintpaulus.eu,,VTI_3Ma_Leerlingen@sgsintpaulus.eu,,,292929186258
 2026-12-07,Ossieur W.,5 ~ 6,13:10:00,3Mc,,,D030,MEC$VT,Adelaere S.,Ossieur Willem,willem.ossieur@sgsintpaulus.eu,,,,,363901189348
 2026-12-07,Arco K. & Tack S.,5,13:10:00,4Hb,,,V243,WIS,De Clerck L. & Tack S.,,,,VTI_4Hb_Leerlingen@sgsintpaulus.eu,,,470899893798
@@ -27,6 +28,7 @@
 2026-12-07,Ossieur W.,7,15:05:00,3Eb,,,D030,MEC$VT,Adelaere S.,Ossieur Willem,willem.ossieur@sgsintpaulus.eu,,,,,363901187398
 2026-12-07,Lagrou S.,7 ~ 8,15:05:00,3Ma,,,PL A103,STUDIE,Seynaeve J.,Lagrou Stefan,Stefan.Lagrou@sgsintpaulus.eu,,VTI_3Ma_Leerlingen@sgsintpaulus.eu,,,274001182268
 2026-12-07,Arco K.,7,15:05:00,3Mb,,,V249,WIS,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,VTI_3Mb_Leerlingen@sgsintpaulus.eu,,,470899891848
+2026-12-07,Lagrou S.,7,15:05:00,3Mc,,,PL A103,TAAK,Vandevoorde H.,Lagrou Stefan,Stefan.Lagrou@sgsintpaulus.eu,,,,BOOKWIDGET, STUDIE,470962197198
 2026-12-08,Arco K.,1 ~ 2,08:25:00,,,,V112,STUDIE SCHOOL 2e GR,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,,,,470899898630
 2026-12-08,Nocon V.,1,08:25:00,1STc,,,PL A103,STUDIE,Van Laere C.,Nocon Vicky,Vicky.Nocon@sgsintpaulus.eu,,VTI_1STc_Leerlingen@sgsintpaulus.eu,,,580912991208
 2026-12-08,Verschaete D.,1,08:25:00,3Mb,,,B090,MEC$VORGp,Adelaere S.,Verschaete Dimitri,dimitri.verschaete@sgsintpaulus.eu,,VTI_3Mb_Leerlingen@sgsintpaulus.eu,,,353878592428
@@ -47,8 +49,8 @@
 2026-12-09,Arco K.,3 ~ 4,10:20:00,2SBHb,,,V122,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,VTI_2SBHb_Leerlingen@sgsintpaulus.eu,,,470899896678
 2026-12-09,Arco K.,5 ~ 6,13:10:00,3HTc & 4Mb,,,V004,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,; VTI_4Mb_Leerlingen@sgsintpaulus.eu,,,470899893778
 2026-12-09,Arco K.,7 ~ 8,15:05:00,3HTc & 4Mb,,,V004,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,; VTI_4Mb_Leerlingen@sgsintpaulus.eu,,,470899891828
-2026-12-10,Arco K.,,16:45:00,,,,33 1230:1300 Koer B,TOEZICHT,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,,,,470899890410
-2026-12-11,Demey M.,1 ~ 2,08:25:00,,,,&WAARA114,STUDIE SCHOOL 2e GR,Nolf M.,Demey Marijn,Marijn.Demey@sgsintpaulus.eu,,,,,371989794800
+2026-12-10,Arco K.,,16:45:00,0,,,&WAAR33 1,HUISWE,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,,,,470899890410
+2026-12-11,Demey M.,1 ~ 2,08:25:00,0,,,A114,STUDIE SCHOOL 2e GR,Nolf M.,Demey Marijn,Marijn.Demey@sgsintpaulus.eu,,,,,371989794800
 2026-12-11,Arco K.,1 ~ 2,08:25:00,2SWb,,,V243,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,VTI_2SWb_Leerlingen@sgsintpaulus.eu,,,470899898609
 2026-12-11,Bossuyt R.,3 ~ 4,10:20:00,0,,,A114,STUDIE SCHOOL 2e GR,Nolf M.,Bossuyt Renilde,renilde.bossuyt@sgsintpaulus.eu,,,,,470938993710
 2026-12-11,Arco K.,3 ~ 4,10:20:00,2SWb,,,V243,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,VTI_2SWb_Leerlingen@sgsintpaulus.eu,,,470899896659
