@@ -35,8 +35,10 @@
 2026-12-07,Desander P.,8,15:55:00,,,,Back,BACK-U,Behouden opdracht,Desander Pedro,Pedro.Desander@sgsintpaulus.eu,,,,,172899176050
 2026-12-08,Arco K.,1 ~ 2,08:25:00,,,,V112,STUDIE SCHOOL 2e GR,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,,,,470899898630
 2026-12-08,Nocon V.,1,08:25:00,1STc,,,PL A103,STUDIE,Van Laere C.,Nocon Vicky,Vicky.Nocon@sgsintpaulus.eu,,VTI_1STc_Leerlingen@sgsintpaulus.eu,,,580912991208
+2026-12-08,Descheemaeker B.,1,08:25:00,2BEMb,,,PL A013,STUDIE,Duymelinck L.,Descheemaeker Bart,Bart.Descheemaeker@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,468919586068
 2026-12-08,Verschaete D.,1,08:25:00,3Mb,,,B090,MEC$VORGp,Adelaere S.,Verschaete Dimitri,dimitri.verschaete@sgsintpaulus.eu,,VTI_3Mb_Leerlingen@sgsintpaulus.eu,,,353878592428
 2026-12-08,Vandeputte L.,2,09:15:00,1STc,,,V124,WIS,Behouden opdracht,Vandeputte Lisa,Lisa.Vandeputte@sgsintpaulus.eu,,VTI_1STc_Leerlingen@sgsintpaulus.eu,,,292878991688
+2026-12-08,Dupret T.,2,09:15:00,2BEMb,,,V114,MAVO,Duymelinck L.,Dupret Tiffany,tiffany.dupret@sgsintpaulus.eu,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,,596941203648
 2026-12-08,Van Coppenolle K.,2,09:15:00,3Mb,,,B090,MEC$VORGp,Adelaere S.,Van Coppenolle Kenneth,kenneth.vancoppenolle@sgsintpaulus.eu,,VTI_3Mb_Leerlingen@sgsintpaulus.eu,,,362850892438
 2026-12-08,Vermeulen S.,,10:20:00,3Ea,,,D110,ELE$EREAp,Breye P.,Vermeulen Stijn,stijn.vermeulen@sgsintpaulus.eu,,,,,351850489228
 2026-12-08,Arco K.,3,10:20:00,3Ma,,,C207,WIS,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,VTI_3Ma_Leerlingen@sgsintpaulus.eu,,,470899896688
@@ -48,9 +50,9 @@
 2026-12-08,Baert M.,6 ~ 7,14:00:00,1Bc,,,D040,TCN$M,Adelaere S.,Baert Miranda,miranda.baert@sgsintpaulus.eu,,VTI_1Bc_Leerlingen@sgsintpaulus.eu,,,465870795498
 2026-12-08,Arco K.,6,14:00:00,3Ea,,,C123,WIS,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,,,,470899892888
 2026-12-08,D'hondt J. & Vermeulen S.,6,14:00:00,3Eb,,,Prak,ELE$EREAp,Breye P. & D'hondt J.,,,,,,,166828680178
-2026-12-08,Dierick R.,7 ~ 8,15:05:00,,,,V221,STUDIE SCHOOL 1st GR,Van Laere C.,Dierick Robbe,robbe.dierick@sgsintpaulus.eu,,,,,487961982640
-2026-12-08,D'hondt J.,7 ~ 8,15:05:00,3Eb,,,Prak,ELE$EREAp,Breye P. & D'hondt J.,,,,,,,166828679128
-2026-12-09,Arco K.,3 ~ 4,10:20:00,2SBHb,,,&WAARV122,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,VTI_2SBHb_Leerlingen@sgsintpaulus.eu,,,470899896678
+2026-12-08,Dierick R.,7 ~ 8,15:05:00,0,,,V221,STUDIE SCHOOL 1st GR,Van Laere C.,Dierick Robbe,robbe.dierick@sgsintpaulus.eu,,,,,487961982640
+2026-12-08,D'hondt J.,7 ~ 8,15:05:00,3Eb,,,&WAARPrak,ELE$EREAp,Breye P. & D'hondt J.,,,,,,,166828679128
+2026-12-09,Arco K.,3 ~ 4,10:20:00,2SBHb,,,V122,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,VTI_2SBHb_Leerlingen@sgsintpaulus.eu,,,470899896678
 2026-12-09,Arco K.,5 ~ 6,13:10:00,3HTc & 4Mb,,,V004,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,; VTI_4Mb_Leerlingen@sgsintpaulus.eu,,,470899893778
 2026-12-09,Arco K.,7 ~ 8,15:05:00,3HTc & 4Mb,,,V004,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,; VTI_4Mb_Leerlingen@sgsintpaulus.eu,,,470899891828
 2026-12-10,Ackerman L. & Lagrou S.,3 ~ 4,10:20:00,6ADT & 6ET & 6MEE & 6MEM,,,A104,EX_EICT + EP,Lagrou S. & Soete V.,,,,VTI_6ADT_Leerlingen@sgsintpaulus.eu; VTI_6ET_Leerlingen@sgsintpaulus.eu; VTI_6MEE_Leerlingen@sgsintpaulus.eu; VTI_6MEM_Leerlingen@sgsintpaulus.eu,,,462951100328
@@ -61,7 +63,6 @@
 2026-12-11,Arco K.,3 ~ 4,10:20:00,2SWb,,,V243,EX_EICT + EP,De Clerck L.,Arco Kurt,kurt.arco@sgsintpaulus.eu,,VTI_2SWb_Leerlingen@sgsintpaulus.eu,,,470899896659
 2026-12-07,Geannuleerde opdracht,,08:25:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202620278
 2026-12-11,Geannuleerde opdracht,,08:25:00,4Hb z & 4Ha z,,,NTB,TAAK,D'Haene H.,,,,,,Geannuleerde opdracht,-202620318
-2026-12-08,Geannuleerde opdracht,1 ~ 2,08:25:00,2BEMb,,,NTB,TAAK,Duymelinck L.,,,,VTI_2BEMb_Leerlingen@sgsintpaulus.eu,,Geannuleerde opdracht,298848684848
 2026-12-08,Geannuleerde opdracht,1,08:25:00,3Md,,,NTB,TAAK,Cornelis F.,,,,,,Geannuleerde opdracht,182878589858
 2026-12-08,Geannuleerde opdracht,2,09:15:00,3Md,,,NTB,TAAK,Cornelis F.,,,,,,Geannuleerde opdracht,182878588958
 2026-12-08,Geannuleerde opdracht,3 ~ 4,10:20:00,3Md,,,NTB,TAAK,Cornelis F.,,,,,,Geannuleerde opdracht,182878587908
